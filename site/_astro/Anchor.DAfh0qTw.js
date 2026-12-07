@@ -1,0 +1,1 @@
+import{r as e,t}from"./cn.C1ssEhKy.js?dpl=dpl_12XWdgFW6DvyzZ3BK1d95JxwGBNo";var n=e();function r({children:e,href:r,className:i,style:a,ref:o,...s}){return(0,n.jsx)(`a`,{href:r||`#`,className:t(`flex items-center justify-center w-full p-2 font-jost font-light text-black`,i),style:a,ref:o,...s,children:e||``})}export{r as t};

@@ -1,0 +1,1 @@
+import{r as e,t}from"./cn.C1ssEhKy.js?dpl=dpl_12XWdgFW6DvyzZ3BK1d95JxwGBNo";var n=e();function r({children:e,className:r,style:i,ref:a,...o}){return(0,n.jsx)(`button`,{className:t(`block w-fit px-6 py-3 bg-transparent border border-white text-white font-light text-sm uppercase cursor-pointer hover:bg-white hover:text-black`,r),style:i,ref:a,...o,children:e||``})}export{r as t};
